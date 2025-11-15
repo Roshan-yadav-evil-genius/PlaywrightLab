@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "LinkedIn Posts Export",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "LinkedIn Posts Export is a tool for extracting the posts and feeds of users, groups and company pages, save them to a CSV file.",
+    "description": ""
+  }
+}

@@ -1,3 +1,4 @@
 .env
 browser_context/
 cookie.json
+manual_browser_data
